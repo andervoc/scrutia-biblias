@@ -1,0 +1,36 @@
+# Bíblias do app Berea
+
+Textos do [eBible.org](https://ebible.org), convertidos para SQLite sem alterar o texto.
+Livros fora do cânon de 66 ficam de fora.
+
+## Biblica® Open Nova Bíblia Viva™
+
+Licença: CC BY-SA 4.0
+
+Biblica® Open Nova Bíblia Viva™  
+Copyright © 2007, 2010 by Biblica, Inc.  
+“Biblica” é uma marca registrada na Oficina de Patentes e Marcas dos Estados Unidos por Biblica, Inc. Usado com permissão.  
+Obra original disponível gratuitamente em www.biblica.com e open.bible.  
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Fonte: https://ebible.org/Scriptures/poronbv_vpl.zip (SHA-256 `267d74180487f66746543c809727645b5fd8bef5e8ad3841b6a066a7f5f82024`)
+
+## Bíblia Portuguesa Mundial
+
+Licença: Domínio público
+
+Bíblia Portuguesa Mundial. Domínio público.  
+https://ebible.org/find/details.php?id=porbrbsl
+
+Fonte: https://ebible.org/Scriptures/porbrbsl_vpl.zip (SHA-256 `ff8dfa4056eb0ac19316330214bc1d26eb6cfe5965c20585f769786e472a7bf7`)
+
+## Bíblia Livre Para Todos
+
+Licença: CC BY-SA 4.0
+
+Bíblia Livre Para Todos (Novo Testamento).  
+Copyright © 2022 Free Bible Ministry, Inc.  
+https://ebible.org/find/details.php?id=porblt  
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Fonte: https://ebible.org/Scriptures/porblt_vpl.zip (SHA-256 `563f67eeb425179c34be99ee04ee8abded889b74d77d56f6a5f6bd451b8bd003`)
