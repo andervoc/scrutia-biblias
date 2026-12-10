@@ -1,6 +1,6 @@
 # Bíblias do app Berea
 
-Textos do [eBible.org](https://ebible.org), convertidos para SQLite sem alterar o texto.
+Textos do [eBible.org](https://ebible.org), convertidos para SQLite sem alterar as palavras (os sinais de parágrafo ¶ são removidos).
 Livros fora do cânon de 66 ficam de fora.
 
 ## Biblica® Open Nova Bíblia Viva™
@@ -34,3 +34,13 @@ https://ebible.org/find/details.php?id=porblt
 https://creativecommons.org/licenses/by-sa/4.0/
 
 Fonte: https://ebible.org/Scriptures/porblt_vpl.zip (SHA-256 `563f67eeb425179c34be99ee04ee8abded889b74d77d56f6a5f6bd451b8bd003`)
+
+## King James Version (inglês)
+
+Licença: Domínio público
+
+King James (Authorized) Version, texto de 1769. Domínio público.  
+No Reino Unido, imprimir ou importar cópias impressas exige permissão da Coroa.  
+https://ebible.org/find/details.php?id=eng-kjv2006
+
+Fonte: https://ebible.org/Scriptures/eng-kjv2006_vpl.zip (SHA-256 `47722e465ca2aec24dd1f3dca19f83413d3703ae00e56d9655771bda6c87d6c1`)

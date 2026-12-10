@@ -37,6 +37,19 @@
       "bytes": 929331,
       "bytes_descompactado": 2060288,
       "sha256": "87fe2fb01125a72e1c625ca60c416c4400f1cd29784c32c24e0f31385676b6c2"
+    },
+    {
+      "id": "engkjv2006",
+      "nome": "King James Version (inglês)",
+      "revisao": 1,
+      "licenca": "Domínio público",
+      "credito": "King James (Authorized) Version, texto de 1769. Domínio público.\nNo Reino Unido, imprimir ou importar cópias impressas exige permissão da Coroa.\nhttps://ebible.org/find/details.php?id=eng-kjv2006",
+      "aviso": "Em inglês",
+      "esquema": 1,
+      "url": "https://github.com/andervoc/berea-biblias/releases/download/v1/engkjv2006-1.db.gz",
+      "bytes": 3408150,
+      "bytes_descompactado": 7856128,
+      "sha256": "ad22b151a2d354a72c4cdfb44233ca385053c32e463a535ef5a0def1ddcf7716"
     }
   ]
 }
