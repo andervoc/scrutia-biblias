@@ -1,4 +1,4 @@
-# Bíblias do app Berea
+# Bíblias do app Scrutia
 
 Textos do [eBible.org](https://ebible.org), convertidos para SQLite sem alterar as palavras (os sinais de parágrafo ¶ são removidos).
 Livros fora do cânon de 66 ficam de fora.
