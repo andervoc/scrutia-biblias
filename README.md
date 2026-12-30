@@ -44,3 +44,14 @@ No Reino Unido, imprimir ou importar cópias impressas exige permissão da Coroa
 https://ebible.org/find/details.php?id=eng-kjv2006
 
 Fonte: https://ebible.org/Scriptures/eng-kjv2006_vpl.zip (SHA-256 `47722e465ca2aec24dd1f3dca19f83413d3703ae00e56d9655771bda6c87d6c1`)
+
+## Versión Biblia Libre
+
+Licença: CC BY-SA 4.0
+
+Versión Biblia Libre.  
+Copyright © 2025 Jonathan Gallagher. Traducción de Jonathan Gallagher y Shelly Barrios de Avila.  
+https://ebible.org/find/details.php?id=spavbl  
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Fonte: https://ebible.org/Scriptures/spavbl_vpl.zip (SHA-256 `8c020479d393c27d0162315c989e6552ccdc14c35accb721f03d836a13a17c8a`)
