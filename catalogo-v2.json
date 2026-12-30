@@ -59,14 +59,14 @@
       "id": "spavbl",
       "idioma": "es",
       "nome": "Versión Biblia Libre",
-      "revisao": 1,
+      "revisao": 2,
       "licenca": "CC BY-SA 4.0",
-      "credito": "Versión Biblia Libre.\nCopyright © 2025 Jonathan Gallagher. Traducción de Jonathan Gallagher y Shelly Barrios de Avila.\nhttps://ebible.org/find/details.php?id=spavbl\nhttps://creativecommons.org/licenses/by-sa/4.0/",
+      "credito": "Versión Biblia Libre.\nCopyright © 2025 Jonathan Gallagher. Traducción de Jonathan Gallagher y Shelly Barrios de Avila.\nhttps://ebible.org/find/details.php?id=spavbl\nhttps://creativecommons.org/licenses/by-sa/4.0/\nTexto con correcciones tipográficas (espacios, acentos, ortografía y separador de millares) respecto de la fuente.",
       "esquema": 1,
-      "url": "https://github.com/andervoc/scrutia-biblias/releases/download/v2/spavbl-1.db.gz",
+      "url": "https://github.com/andervoc/scrutia-biblias/releases/download/v2/spavbl-2.db.gz",
       "bytes": 3572466,
       "bytes_descompactado": 7897088,
-      "sha256": "28efe954e03f73a18f1e625ab24d2b6a273df175d2e868f160edff17117dc2e0"
+      "sha256": "7a54d8a90d6f14605207de24565dd11ee2dc224d0aa7e706fb8935919c5786e7"
     }
   ]
 }

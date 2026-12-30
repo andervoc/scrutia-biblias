@@ -1,6 +1,6 @@
 # Bíblias do app Scrutia
 
-Textos do [eBible.org](https://ebible.org), convertidos para SQLite sem alterar as palavras (os sinais de parágrafo ¶ são removidos).
+Textos do [eBible.org](https://ebible.org), convertidos para SQLite sem alterar as palavras (os sinais de parágrafo ¶ são removidos). Correções na fonte são indicadas no crédito da versão.
 Livros fora do cânon de 66 ficam de fora.
 
 ## Biblica® Open Nova Bíblia Viva™
@@ -52,6 +52,7 @@ Licença: CC BY-SA 4.0
 Versión Biblia Libre.  
 Copyright © 2025 Jonathan Gallagher. Traducción de Jonathan Gallagher y Shelly Barrios de Avila.  
 https://ebible.org/find/details.php?id=spavbl  
-https://creativecommons.org/licenses/by-sa/4.0/
+https://creativecommons.org/licenses/by-sa/4.0/  
+Texto con correcciones tipográficas (espacios, acentos, ortografía y separador de millares) respecto de la fuente.
 
 Fonte: https://ebible.org/Scriptures/spavbl_vpl.zip (SHA-256 `8c020479d393c27d0162315c989e6552ccdc14c35accb721f03d836a13a17c8a`)
